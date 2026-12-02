@@ -5,8 +5,7 @@ network. The timetable runs on its own until something goes wrong: a car blocks 
 track, a breaker trips, a concert ends and 20,000 people want to go home. Then it's
 your job to keep the trams moving.
 
-- Real networks: Praha, Brno, Kraków, Warszawa, the Katowice region, Berlin, Dresden,
-  Leipzig, plus the fictional city of Brod
+- Networks: Praha plus the fictional city of Brod
 - Every tram is simulated: timetables, course numbers, delays, passengers, power supply
 - Planned closures, sudden incidents and big events
 - A built-in map editor, and a tool that turns any city's public timetable data (GTFS)
